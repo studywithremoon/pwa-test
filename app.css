@@ -394,3 +394,4 @@ a#t-goalset{color:#7dd3fc!important}
 
 @media print{.snb{display:none!important}}
 @media print{span.r{position:fixed!important;top:50%!important;left:50%!important;transform:translate(-50%,-50%)!important;font-size:340px!important;color:#000!important;opacity:.06!important;z-index:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
