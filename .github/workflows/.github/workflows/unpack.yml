@@ -1,0 +1,16 @@
+name: unpack
+on: push
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p /tmp/sz && unzip -o 72-files.zip -d /tmp/sz && cp -r /tmp/sz/. . && rm -f 72-files.zip .github/workflows/unpack.yml
+      - run: |
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add -A
+          git commit -m "unpack site" || echo nothing
+          git push
