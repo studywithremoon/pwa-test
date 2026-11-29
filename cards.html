@@ -102,4 +102,4 @@ function run(q){set.innerHTML='';box.innerHTML='';var i=0,flip=false,done=0,tot=
  function fin(){var w=el('div','res');w.appendChild(el('b','big','خلصت!'));w.appendChild(el('div','','راجعت '+done+' بطاقة. اللي محتاج مراجعة هيرجعلك في وقته.'));var b=el('button','bt go','رجوع');b.type='button';b.style.marginTop='10px';b.onclick=home;w.appendChild(b);box.appendChild(w)}
  show()}
 fetch('defs.json').then(function(r){return r.json()}).then(function(d){DATA=d;home()}).catch(function(){box.textContent='تعذر تحميل البطاقات'});
-})()</script><p class="foot">للمراجعة والتدريب</p></main></div><script src="feat.js?v=7" defer></script></body></html>
+})()</script><p class="foot">للمراجعة والتدريب</p></main></div><script src="feat.js?v=11" defer></script></body></html>

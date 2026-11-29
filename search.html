@@ -37,4 +37,4 @@ var xs=(data.idx.e||[]).filter(function(d){return norm(d.t).indexOf(t)>-1||norm(
 if(xs.length){h+='<div class="grp">دروس وصفحات ('+xs.length+')</div>';xs.slice(0,20).forEach(function(d){var cc=data.idx.c&&data.idx.c[d.c];h+=item((cc?cc.f:'dash.html')+(d.k?'#p'+d.k+'-'+d.i:''),d.t,d.b,cc?cc.n:'',raw)});if(xs.length>20)h+='<div class="foot">و '+(xs.length-20)+' نتيجة أخرى</div>'}
 out.innerHTML=h||'<div class="none">مفيش نتائج مطابقة — جرب كلمة تانية</div>'}
 $('q').addEventListener('input',go);
-})()</script><script src="feat.js?v=10" defer></script></body></html>
+})()</script><script src="feat.js?v=11" defer></script></body></html>
